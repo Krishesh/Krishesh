@@ -24,9 +24,9 @@ That is where Selly Nepal started, and they are still who I write code for. This
 
 ### `827 m` &nbsp; Nayabazar, Pokhara
 
-The early trail is still public down in my repos: Flutter apps, Django class projects, NCIT notes. Everything after that was learned by shipping to real shops.
+The early trail is still public down in my repos: Flutter apps, Django class projects. Everything after that was learned by shipping to real shops.
 
-### `base camp` &nbsp; Selly Nepal, founder & CTO
+### `base camp` &nbsp; Selly Nepal, Founder & CTO
 
 *Simplicity, empowered digitally.* We don't ask shops to change how they work; we start from how a Nepali shop already works (udhar, festival rushes, load-shedding, Bikram Sambat dates) and build the software around that.
 
