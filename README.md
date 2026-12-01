@@ -74,5 +74,5 @@ Machhapuchhre is sacred and closed to climbers. Nobody has officially stood on t
 
 <p align="center">
   <br>
-  <sub>चिया पिउन आउनुस्. Chiya's on us at Nayabazar, Ward 9.</sub>
+  <sub>कफी पिउन आउनुस्. Coffee is on us at Nayabazar, Ward 9.</sub>
 </p>
