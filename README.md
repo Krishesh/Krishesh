@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://sellynepal.com">sellynepal.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://website.sellynepal.com">Selly ERP</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:info@sellynepal.com">info@sellynepal.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/company/sellynepal/">linkedin</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.instagram.com/sellynepal/">instagram</a>
+  <a href="https://sellynepal.com">sellynepal.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:info@sellynepal.com">info@sellynepal.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/company/sellynepal/">linkedin</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.instagram.com/sellynepal/">instagram</a>
 </p>
 
 <br>
