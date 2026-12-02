@@ -55,11 +55,11 @@ Machhapuchhre is sacred and closed to climbers. Nobody has officially stood on t
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fishtail-night.svg">
-  <img alt="My contributions over the last year, drawn as Machhapuchhre. Each contribution is a metre of fresh snow." src="assets/fishtail-dawn.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krishesh/Krishesh/output/fishtail-night.svg">
+  <img alt="My contributions over the last year, drawn as Machhapuchhre. Each contribution is a metre of fresh snow." src="https://raw.githubusercontent.com/Krishesh/Krishesh/output/fishtail-dawn.svg" width="100%">
 </picture>
 
-<p align="center"><sub>The mountain above is my last year on GitHub. The ridge is traced from the Selly Nepal himal mark; every contribution adds fresh snow. Redrawn nightly at 00:00 NPT.</sub></p>
+<p align="center"><sub>The mountain above is my last year on GitHub. The ridge is traced from the Selly Nepal himal mark; every contribution adds fresh snow. Redrawn every 30 minutes.</sub></p>
 
 <br>
 

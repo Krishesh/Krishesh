@@ -1,16 +1,22 @@
 name: fishtail
 
-# Redraws the contribution mountain every night at 00:00 Nepal time (18:15 UTC).
+# Redraws the contribution mountain every 30 minutes.
+# The SVGs go to the `output` branch as a single force-pushed commit,
+# so main's history stays clean. The README loads them from that branch.
 on:
   schedule:
-    - cron: "15 18 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/scripts/**"]
+    paths: [".github/scripts/**", ".github/workflows/fishtail.yml"]
 
 permissions:
   contents: write
+
+concurrency:
+  group: fishtail
+  cancel-in-progress: true
 
 jobs:
   draw:
@@ -22,20 +28,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Draw the static scenes
-        run: python .github/scripts/fishtail.py static
-
       - name: Draw the contribution mountain
         env:
-          # Add a classic PAT (scope: read:user, repo) as FISHTAIL_TOKEN to count private work.
+          # Optional: a classic PAT (read:user, repo) as FISHTAIL_TOKEN counts private work in languages.
           GITHUB_TOKEN: ${{ secrets.FISHTAIL_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          FISHTAIL_OUT: ${{ runner.temp }}/out
         run: python .github/scripts/fishtail.py contrib
 
-      - name: Commit
+      - name: Publish to the output branch
+        working-directory: ${{ runner.temp }}/out
         run: |
+          git init -q -b output
           git config user.name "fishtail-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets
-          git diff --cached --quiet || git commit -m "fishtail: redraw $(date -u +%F)"
-          git push
+          git add .
+          git commit -q -m "fishtail: $(TZ=Asia/Kathmandu date '+%F %H:%M') NPT"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output

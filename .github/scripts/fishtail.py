@@ -18,11 +18,13 @@ import random
 import re
 import sys
 import urllib.request
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
+
+NPT = timezone(timedelta(hours=5, minutes=45))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
-OUT = os.path.join(ROOT, "assets")
+OUT = os.environ.get("FISHTAIL_OUT") or os.path.join(ROOT, "assets")
 
 SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, 'Nirmala UI', 'Kohinoor Devanagari', 'Noto Sans Devanagari', sans-serif"
 MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
@@ -537,7 +539,7 @@ def contrib(theme_name, user):
     for i, c in enumerate(T["snow"]):
         p.append(f'<rect x="{lx + 68 + i * 22}" y="{H - 38}" width="16" height="12" rx="2" fill="{c}"/>')
     p.append(f'<text x="{lx + 160}" y="{H - 28}">deep snow</text></g>')
-    p.append(f'<text x="38" y="{H - 28}" font-family="{MONO}" font-size="10.5" fill="{T["card_sub"]}">ridge traced from the Selly Nepal himal mark · updated {date.today().isoformat()}</text>')
+    p.append(f'<text x="38" y="{H - 28}" font-family="{MONO}" font-size="10.5" fill="{T["card_sub"]}">ridge traced from the Selly Nepal himal mark · updated {datetime.now(NPT).strftime("%d %b %Y, %H:%M").lstrip("0")} NPT</text>')
     write(f"fishtail-{theme_name}.svg", p)
 
 
